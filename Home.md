@@ -1,1 +1,1 @@
-Welcome to the lgr wiki! By: MOHAMMED ISRAIL
+Welcome to the lgr wiki!
